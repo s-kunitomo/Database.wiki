@@ -1,5 +1,5 @@
 # DDL(Data Definition Language)
-1. CREATE
+1. CREATE 
 1.1 データベース 
 ``` 
 create database python; 
@@ -161,5 +161,28 @@ alter table pritest
 ## 統計情報
 
 
+## データ 
+### INSERT 
+```
+insert into pritest()
+```
+
+
 ## 参考サイト
 * [w3c school](http://www.w3schools.com/sql/default.asp)
+
+# ストアドプロシジャ
+## 作成
+```
+```
+
+## 更新
+```
+```
+
+## 削除
+```
+```
+
+## 参考サイト
+* [ストアドプロシージャの基本的ななにか](http://qiita.com/setsuna82001/items/e742338eb93e3a48ba46)
