@@ -77,8 +77,37 @@ drop table pritest
 * mediumblob       ラージバイナリ(最大 16777215 bytes)
 * largeblob        ラージバイナリ(最大 4294967295 bytes)
 
+1. ドメインのみ変更(modify)
+```
+alter table pritest modify id bigint;
+```
+
+2. ドメイン／名前を変更(change)
+```
+alter table pritest change id no biging not null;
+```
+
 ## 制約
 1. 主キー
+* create文 
+```
+create table pritest
+(
+    id int primary key,
+    name varchar(10)
+); 
+```
+
+* alter文
+``` 
+alter table pritest add
+constraint KEY_NAME primary key
+(
+    id
+);
+```
+
+2. 外部キー
 * create文 
 ```
 create table pritest
@@ -93,13 +122,44 @@ create table pritest
 alter table pritest
 ```
 
-2. 外部キー
-
 3. NOT NULL
+* create文 
+```
+create table pritest
+(
+    id int primary key,
+    name varchar(10)
+); 
+```
+
+* alter文
+``` 
+alter table pritest
+```
 
 4. UNIQUE
+* create文 
+```
+create table pritest
+(
+    id int primary key,
+    name varchar(10)
+); 
+```
+
+* alter文
+``` 
+alter table pritest
+```
+
+5. check制約
+
 
 ## インデックス
 
 
 ## 統計情報
+
+
+## 参考サイト
+* [w3c school](http://www.w3schools.com/sql/default.asp)
