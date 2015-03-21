@@ -1,6 +1,6 @@
 # DDL(Data Definition Language)
 1. CREATE
-* データベース 
+1.1 データベース 
 ``` 
 create database python; 
 ```
@@ -8,8 +8,8 @@ create database python;
 create database python default character set utf8; 
 ```
 
-* テーブル 
-基本 
+1.2 テーブル 
+* 基本 
 ``` 
 create table pritest
 (
@@ -18,23 +18,40 @@ create table pritest
 ); 
 ```
 
-制約条件を指定
+* 制約条件を指定
 ```
 create table pritest
 (
     id int not null primary key,
     name varchar(10)
 );
+
+create table pritest
+(
+    id int,
+    name varchar(10),
+    constraint id primary key
+    (
+    	id
+    )
+) engine = InnoDB;
 ```
 
-2. ALTER
-* テーブル 
-``` 
-create table goods
-(
-id int, name varchar(20), price int
-); 
+* エンジンの指定
 ```
+create table pritest
+(
+    id int not null primary key,
+    name varchar(10)
+) engine = InnoDB;
+```
+2. ALTER
+* カラムの名前変更
+``` 
+alter table pritest change id no int not null; 
+```
+
+* カラムの追加
 
 3. DROP
 * テーブル
@@ -66,9 +83,14 @@ drop table pritest
 ```
 create table pritest
 (
-    id int **primary key**,
+    id int primary key,
     name varchar(10)
 ); 
+```
+
+* alter文
+``` 
+alter table pritest
 ```
 
 2. 外部キー
