@@ -30,7 +30,10 @@ create table pritest
 2. ALTER
 * テーブル 
 ``` 
-create table goods(id int, name varchar(20), price int); 
+create table goods
+(
+id int, name varchar(20), price int
+); 
 ```
 
 3. DROP
@@ -59,9 +62,20 @@ drop table pritest
 
 ## 制約
 1. 主キー
-
+* create文 
+```
+create table pritest
+(
+    id int **primary key**,
+    name varchar(10)
+); 
+```
 
 2. 外部キー
+
+3. NOT NULL
+
+4. UNIQUE
 
 ## インデックス
 
